@@ -1,5 +1,5 @@
 Welcome to the nginx-auth-ldap wiki!
 
-[How to install](wiki/How-to-install)
+[How to install](How-to-install)
 
-[Configuration examples](wiki/ConfigExamples)
+[Configuration examples](Configuration-Examples)
